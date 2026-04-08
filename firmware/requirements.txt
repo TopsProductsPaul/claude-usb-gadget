@@ -1,0 +1,4 @@
+# CircuitPython libraries needed (copy to CIRCUITPY/lib/)
+# Download from https://circuitpython.org/libraries
+#
+# adafruit_motor (folder)

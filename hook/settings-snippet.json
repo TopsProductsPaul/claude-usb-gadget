@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 /Users/paulkopyto/PERSONAL/claude-usb-gadget/host/notify.py"
+          }
+        ]
+      }
+    ]
+  }
+}
